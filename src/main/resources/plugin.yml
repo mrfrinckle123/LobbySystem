@@ -1,1 +1,12 @@
-
+name: LobbySystem
+version: 1.0.0
+main: com.diamondsmp.lobby.LobbyPlugin
+api-version: '1.21'
+softdepend: [DiamondSMP, Multiverse-Core]
+commands:
+  setlobby:
+    description: Set the server lobby spawn point
+    permission: lobby.admin
+  lobby:
+    description: Teleport to the server lobby
+    aliases: [hub]
